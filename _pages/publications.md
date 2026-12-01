@@ -4,6 +4,8 @@ permalink: /publications/
 ---
 
 ## 2026
+13\. **Sun, Feinuo** and Carla Shoff. 2026. “Geographic variation in pain-related conditions among older Original Medicare beneficiaries across US counties, 2016-2023.” American Journal of Preventive Medicine. [link](https://doi.org/10.1016/j.amepre.2026.108654)
+
 12\. **Sun, Feinuo**, Akib Zaman, and Rui Huang. 2026. “Managing Existing Pain: Predicting Pain Progression and Improvement Using Machine Learning Approaches.” Annals of Epidemiology. [link](https://authors.elsevier.com/a/1nxjx3k7xG38CA)
 
 11\. **Sun, Feinuo** and Kai Zhang. 2026. “Long-term exposure to extreme temperature and high-impact chronic pain among middle-aged and older U.S. adults.” Environmental Research: Health. [link](https://iopscience.iop.org/article/10.1088/2752-5309/ae8717)
